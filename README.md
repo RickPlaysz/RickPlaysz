@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Rick" width="100%">
-</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RickPlaysz&color=e2654a&style=flat-square&label=Profile+views" alt="Profile views">
