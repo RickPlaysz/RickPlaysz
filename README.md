@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Rick</h1>
 
 <p align="center">
-  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=Admin+at+Samatva+Roleplay;Managing+the+dev+team;Testing+every+script+before+it+ships;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
+  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=560&lines=Admin+at+Samatva+Roleplay;Managing+the+dev+team;Testing+every+script+before+it+ships;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RickPlaysz&color=6d3fc0&style=for-the-badge&label=Profile+views" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=RickPlaysz&color=0ea5e9&style=for-the-badge&label=Profile+views" alt="Profile views">
 </p>
 
 ### About me
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RickPlaysz&theme=tokyonight&hide_border=true&background=1a1b27&ring=e2654a&fire=e2654a&currStreakLabel=e2654a" alt="Streak">
+  <img src="https://streak-stats.demolab.com?user=RickPlaysz&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee&currStreakNum=e0f2fe&sideNums=7dd3fc&sideLabels=38bdf8&dates=94a3b8&stroke=1e3a5f" alt="Streak">
 </p>
 
 <p align="center">
