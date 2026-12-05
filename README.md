@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d3fc0,100:e2654a&height=200&section=header&text=Rick&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Samatva%20Roleplay%20%E2%80%A2%20Kolkata&descAlignY=58&descSize=20&animation=fadeIn" alt="Rick" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d3fc0,100:e2654a&height=200&section=header&text=Rick&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Lead%20dev%20at%20Samatva%20Roleplay&descAlignY=58&descSize=20&animation=fadeIn" alt="Rick" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=Making+FiveM+scripts;Running+Samatva+Roleplay;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
+  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=Making+FiveM+scripts;Lead+dev+at+Samatva+Roleplay;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 ### About me
 
 - I'm Rick, from Kolkata, India.
-- I run **Samatva Roleplay**, a FiveM server, and most of its custom scripts started as my ideas.
+- I am the lead dev at **Samatva Roleplay**, a FiveM server, and most of its custom scripts started as my ideas.
 - I also play with Blender, Discord bots and video editing.
 
 ### What I work with
