@@ -25,7 +25,17 @@ I'm Rick from Kolkata. I run **Samatva Roleplay**, a FiveM server, and write mos
 ### GitHub stats
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics">
+  <img src="metrics/overview.svg" alt="Overview">
+</p>
+
+<p align="center">
+  <img src="metrics/calendar.svg" alt="Contribution calendar" width="49%">
+  <img src="metrics/languages.svg" alt="Most used languages" width="49%">
+</p>
+
+<p align="center">
+  <img src="metrics/habits.svg" alt="Coding habits" width="49%">
+  <img src="metrics/achievements.svg" alt="Achievements" width="49%">
 </p>
 
 ### Find me
