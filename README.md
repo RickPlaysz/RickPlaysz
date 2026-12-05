@@ -24,7 +24,7 @@
 ### Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=RickPlaysz&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies">
+  <img src="https://github-trophies.vercel.app/?username=RickPlaysz&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies">
 </p>
 
 ### GitHub stats
