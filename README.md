@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://count.getloli.com/@RickPlaysz?theme=nixietube-1&padding=6&scale=0.5&darkmode=0" alt="Profile views"><br><sub>profile views</sub>
+  <img src="metrics/views.svg" alt="Profile views"><img src="https://hits.sh/github.com/RickPlaysz.svg" alt="" width="1" height="1">
 </p>
 
 ### About me

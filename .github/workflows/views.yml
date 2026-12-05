@@ -1,0 +1,38 @@
+name: Views
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  views:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render views card
+        run: |
+          n=$(curl -s --max-time 20 "https://hits.sh/github.com/RickPlaysz.svg" | grep -o '<text x[^>]*>[0-9,.kKmM]*</text>' | tail -1 | sed 's/<[^>]*>//g')
+          [ -n "$n" ] || exit 1
+          mkdir -p metrics
+          cat > metrics/views.svg <<EOF
+          <svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1d4ed8"/>
+                <stop offset="0.55" stop-color="#0ea5e9"/>
+                <stop offset="1" stop-color="#67e8f9"/>
+              </linearGradient>
+            </defs>
+            <rect x="0.5" y="0.5" width="299" height="71" rx="16" fill="#0d1117" stroke="#1e3a5f"/>
+            <circle cx="40" cy="36" r="20" fill="url(#g)"/>
+            <path d="M28 36c3-5 7.5-7.5 12-7.5s9 2.5 12 7.5c-3 5-7.5 7.5-12 7.5s-9-2.5-12-7.5z" fill="none" stroke="#0d1117" stroke-width="2.4" stroke-linejoin="round"/>
+            <circle cx="40" cy="36" r="3.6" fill="#0d1117"/>
+            <text x="74" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">$n</text>
+            <text x="74" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#7dd3fc">PROFILE VIEWS</text>
+          </svg>
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics/views.svg
+          git diff --cached --quiet || { git commit -m "Update views card [skip ci]"; git push; }
