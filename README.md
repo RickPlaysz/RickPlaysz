@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d3fc0,100:e2654a&height=200&section=header&text=Rick&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=FiveM%20developer%20%E2%80%A2%20Samatva%20Roleplay&descAlignY=58&descSize=20&animation=fadeIn" alt="Rick" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d3fc0,100:e2654a&height=200&section=header&text=Rick&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Vibecoder%20%E2%80%A2%20Kolkata&descAlignY=58&descSize=20&animation=fadeIn" alt="Rick" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=I+build+Samatva+Roleplay+from+scratch;Phones%2C+banks%2C+car+dealers+and+jobs;Lua+on+the+server%2C+React+on+the+screen;Props+and+animations+in+Blender" alt="Typing intro"></a>
+  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=Vibecoding+FiveM+scripts+with+AI;Running+Samatva+Roleplay;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
 </p>
 
 <p align="center">
@@ -13,10 +13,10 @@
 ### About me
 
 - I'm Rick, from Kolkata, India.
-- I run **Samatva Roleplay**, a FiveM server, and write most of its custom resources myself.
-- Things I've built for it: an in-game phone and tablet, banking, car dealerships and rentals, jobs, a racing system, weather sync and admin tools.
-- I model and rig props in Blender, build Discord bots and edit videos.
-- Right now I'm working on the lumberjack job and new phone apps.
+- I'm a vibecoder, not a trained dev. I make things with AI and learn as I go.
+- I run **Samatva Roleplay**, a FiveM server, and most of its custom scripts started as my ideas.
+- I also play with Blender, Discord bots and video editing.
+
 ### What I work with
 
 <p align="center">
