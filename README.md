@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RickPlaysz&color=1d4ed8&style=for-the-badge&label=Profile+views" alt="Profile views">
+  <img src="https://hits.sh/github.com/RickPlaysz.svg?style=flat-square&label=profile%20views&color=1d4ed8&labelColor=161b22" alt="Profile views">
 </p>
 
 ### About me
