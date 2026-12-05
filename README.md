@@ -27,8 +27,8 @@ I'm Rick from Kolkata. I run **Samatva Roleplay**, a FiveM server, and write mos
 ### Find me
 
 <p align="center">
-  <a href="https://www.youtube.com/@RickPlayzs"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.artstation.com/rickplayz"><img src="https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation"></a>
-  <a href="https://www.instagram.com/rick_playsz/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://x.com/RickPlayz14"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.youtube.com/@RickPlayzs"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="36" height="36"></a>&nbsp;&nbsp;
+  <a href="https://www.artstation.com/rickplayz"><img src="https://cdn.simpleicons.org/artstation/13AFF0" alt="ArtStation" width="36" height="36"></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/rick_playsz/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="36" height="36"></a>&nbsp;&nbsp;
+  <a href="https://x.com/RickPlayz14"><img src="https://cdn.simpleicons.org/x/white" alt="X" width="36" height="36"></a>&nbsp;&nbsp;
 </p>
