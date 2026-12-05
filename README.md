@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d3fc0,100:e2654a&height=200&section=header&text=Rick&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Admin%20at%20Samatva%20Roleplay&descAlignY=58&descSize=20&animation=fadeIn" alt="Rick" width="100%">
-</p>
+<h1 align="center">Hi, I'm Rick</h1>
 
 <p align="center">
   <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E2654A&center=true&vCenter=true&width=560&lines=Admin+at+Samatva+Roleplay;Managing+the+dev+team;Testing+every+script+before+it+ships;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
@@ -60,4 +58,3 @@
   <a href="https://x.com/RickPlayz14"><img src="https://cdn.simpleicons.org/x/white" alt="X" width="36" height="36"></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e2654a,50:6d3fc0,100:1a1b27&height=110&section=footer" alt="" width="100%">
