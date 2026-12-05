@@ -15,6 +15,10 @@ jobs:
           n=$(curl -s --max-time 20 "https://hits.sh/github.com/RickPlaysz.svg" | grep -o '<text x[^>]*>[0-9,.kKmM]*</text>' | tail -1 | sed 's/<[^>]*>//g')
           [ -n "$n" ] || exit 1
           mkdir -p metrics
+          reads=$(( $(cat metrics/views-reads 2>/dev/null || echo 0) + 1 ))
+          echo $reads > metrics/views-reads
+          n=$(( ${n//,/} - reads ))
+          [ "$n" -ge 0 ] || n=0
           cat > metrics/views.svg <<EOF
           <svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
             <defs>
