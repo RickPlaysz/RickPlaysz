@@ -21,7 +21,6 @@ I'm Rick from Kolkata. I run **Samatva Roleplay**, a FiveM server, and write mos
 <p align="center">
   <img src="metrics/calendar.svg" alt="Contribution calendar">
   <img src="metrics/languages.svg" alt="Most used languages">
-  <img src="metrics/lines.svg" alt="Lines of code changed">
 </p>
 
 ### Find me
