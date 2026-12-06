@@ -54,7 +54,7 @@
 <p align="center">
   <a href="https://www.youtube.com/@RickPlayzs"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="36" height="36"></a>&nbsp;&nbsp;
   <a href="https://www.artstation.com/rickplayz"><img src="https://cdn.simpleicons.org/artstation/13AFF0" alt="ArtStation" width="36" height="36"></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/rick_playsz/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="36" height="36"></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/rick_playzs/"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="36" height="36"></a>&nbsp;&nbsp;
   <a href="https://x.com/RickPlayz14"><img src="https://cdn.simpleicons.org/x/white" alt="X" width="36" height="36"></a>
 </p>
 
