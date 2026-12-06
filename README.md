@@ -18,7 +18,9 @@
 ### What I work with
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=lua,js,ts,java,py,html,css,svelte,vue,react,vite,tailwind,bun,nodejs,mysql,docker,discord,blender,pr&theme=dark&perline=10" alt="Lua, JavaScript, TypeScript, Java, Python, HTML, CSS, Svelte, Vue, React, Vite, Tailwind, Bun, Node.js, MySQL (SQL), Docker, Discord, Blender, Premiere Pro"></a>
+  <img src="https://skillicons.dev/icons?theme=dark&i=lua,js,ts,java,py,html,css" alt="Lua, JavaScript, TypeScript, Java, Python, HTML, CSS"><br>
+  <img src="https://skillicons.dev/icons?theme=dark&i=svelte,vue,react,vite,tailwind,bun,nodejs" alt="Svelte, Vue, React, Vite, Tailwind, Bun, Node.js"><br>
+  <img src="https://skillicons.dev/icons?theme=dark&i=mysql" alt="MySQL"><img src="assets/mariadb.svg" alt="MariaDB"><img src="https://skillicons.dev/icons?theme=dark&i=supabase,docker,discord,blender,pr" alt="Supabase, Docker, Discord, Blender, Premiere Pro">
 </p>
 
 ### Trophies
