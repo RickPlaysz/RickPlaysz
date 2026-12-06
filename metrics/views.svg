@@ -10,6 +10,6 @@
   <circle cx="40" cy="36" r="20" fill="url(#g)"/>
   <path d="M28 36c3-5 7.5-7.5 12-7.5s9 2.5 12 7.5c-3 5-7.5 7.5-12 7.5s-9-2.5-12-7.5z" fill="none" stroke="#0d1117" stroke-width="2.4" stroke-linejoin="round"/>
   <circle cx="40" cy="36" r="3.6" fill="#0d1117"/>
-  <text x="74" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">10</text>
+  <text x="74" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="url(#g)">12</text>
   <text x="74" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#7dd3fc">PROFILE VIEWS</text>
 </svg>
