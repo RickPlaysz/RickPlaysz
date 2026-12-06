@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Rick</h1>
 
 <p align="center">
-  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=560&lines=Admin+at+Samatva+Roleplay;Managing+the+dev+team;Testing+every+script+before+it+ships;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
+  <a href="https://github.com/RickPlaysz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=560&lines=Admin+at+Samatva+Roleplay;Testing+every+script+before+it+ships;Messing+around+in+Blender;Editing+videos+for+fun" alt="Typing intro"></a>
 </p>
 
 <p align="center">
